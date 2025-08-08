@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SEN510 Cloud Computing Webinar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: #232f3e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        header p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #232f3e;
+            border-bottom: 2px solid #f0ad4e;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            padding: 5px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #232f3e;
+            color: white;
+            margin-top: 20px;
+        }
+        button {
+            background: #f0ad4e;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+            color: white;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #ec971f;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SEN510 Cloud Computing</h1>
+    <p>Presentation on Introduction to Cloud Computing and Cloud Storage using AWS</p>
+</header>
+
+<main>
+    <section>
+        <h2>Lecturers in Charge</h2>
+        <p>Prof. K.G Akintola</p>
+        <p>Dr. Jimoh Ibrahim</p>
+    </section>
+
+    <section>
+        <h2>Group Members</h2>
+        <ul id="group-list"></ul>
+        <button onclick="shuffleNames()">Shuffle Members</button>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 SEN510 Cloud Computing Webinar | AWS S3 Presentation
+</footer>
+
+<script>
+    const members = [
+        "OLADIRAN ISAAC AKINOLA",
+        "OLANIPEKUN OLADAPO MICHAEL",
+        "OLANIPEKUN VICTOR OYINMOLADUN",
+        "OLUKOYA OLUWAKEWASOLA OYINKANSOLA",
+        "ONI MIGHTY ONIOLUWA",
+        "ONI OLUWASEUN TIMILEYIN",
+        "ONUH BERNARD IFEANYICHUKWU",
+        "ONYEMA OKECHI EBERE",
+        "ORIOKE AYOBAMI SIMEON",
+        "OSHUN JOSHUA OLADIMEJI",
+        "OYEDARA OMOWALE ADEMOLA",
+        "OYEWOLE ADEOLU SIMON",
+        "OYEYEMI KOREDE BABATUNDE",
+        "SALAKO DAMILOLA EMMANUEL",
+        "SARAFADEEN IBRAHIM OYINKOLADE",
+        "TUBI EMMA BOLAJOKO",
+        "ADEDEJI ADEDAMOLA FAITH",
+        "JESULOLA PETER ADEYINKA",
+        "ONAH ARINZE THANKGOD",
+        "OGBELEKA SAMSON",
+        "AFOLABI GBOYEGA EMMANUEL",
+        "FABAMISE CHRISTSON"
+    ];
+
+    function displayNames(list) {
+        const ul = document.getElementById("group-list");
+        ul.innerHTML = "";
+        list.forEach(name => {
+            const li = document.createElement("li");
+            li.textContent = name;
+            ul.appendChild(li);
+        });
+    }
+
+    function shuffleNames() {
+        const shuffled = [...members].sort(() => Math.random() - 0.5);
+        displayNames(shuffled);
+    }
+
+    // Initial display
+    displayNames(members);
+</script>
+
+</body>
+</html>
